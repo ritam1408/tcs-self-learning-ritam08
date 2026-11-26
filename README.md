@@ -9,13 +9,12 @@ Faculty In-Charge: Mr. Sanjay Mirchandani
 
 ## Run it
 
-Open `index.html` in a modern browser, or serve this folder locally:
 
 ```sh
 python3 -m http.server 8000
 ```
 
-Then open <http://localhost:8000>. The Google Fonts import is optional; the app uses local system fallbacks when offline.
+Then open <http://localhost:8000>. 
 
 ## Lessons
 
@@ -31,10 +30,6 @@ Then open <http://localhost:8000>. The Google Fonts import is optional; the app 
 
 Each lesson includes quick examples, an input runner, an outcome and trace, a machine map or production rules, a transition table, and a short conceptual note. On narrow screens, the topic navigation becomes a horizontal strip.
 
-## Project structure
 
-- `index.html` — application shell and semantic page layout
-- `styles.css` — responsive visual design
-- `app.js` — lesson data, machine definitions, simulators, and conversions
 
 
