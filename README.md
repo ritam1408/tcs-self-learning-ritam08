@@ -1,6 +1,11 @@
-# Statecraft — Automata Learning Lab
-
-A small, self-contained browser project for exploring nine Theory of Computation topics. It uses plain HTML, CSS, and JavaScript; no installation, build step, backend, or JFLAP app is required.
+# Theory of Computer Science (TCS) – JFLAP Self-Learning Assignment
+Student Name: Ritam
+Roll No: 8
+Class / Division: D12A
+Subject: Theory of Computer Science (TCS) (26CMPC51)
+Department: Department of Computer Engineering
+Institution: Vivekanand Education Society's Institute of Technology (VESIT)
+Faculty In-Charge: Mr. Sanjay Mirchandani
 
 ## Run it
 
@@ -32,6 +37,4 @@ Each lesson includes quick examples, an input runner, an outcome and trace, a ma
 - `styles.css` — responsive visual design
 - `app.js` — lesson data, machine definitions, simulators, and conversions
 
-## References
 
-The lesson selection and examples are based on the JFLAP practical themes in [TCS-JFLAP-Self-Learning](https://github.com/arckrishna/TCS-JFLAP-Self-Learning) and [Self-Learning](https://github.com/2024vineetbhagwani-95/Self-Learning). This project is a separate browser-based teaching interface and does not bundle their JFLAP files.
